@@ -1,46 +1,36 @@
-# Arquitectura de Computadoras
+# 📚 Arquitectura de Computadoras - UNLP
 
-Este repositorio contiene la resolución de las prácticas, ejercicios y trabajos correspondientes a la materia **Arquitectura de Computadoras**. El curso aborda el funcionamiento interno de una computadora, desde la representación de la información hasta la programación en lenguaje ensamblador y el estudio de arquitecturas de procesadores.
-
----
+¡Hola! En este repositorio voy subiendo las resoluciones de las prácticas y ejercicios de la materia Arquitectura de Computadoras, cursada en la Facultad de Informática de la UNLP.
 
 ## ⚠️ Disclaimer
 > [!IMPORTANT]
-> Las resoluciones compartidas en este repositorio son de carácter personal. No representan las soluciones oficiales de las cátedras.
+> Las resoluciones compartidas en este repositorio son de carácter personal. No representan necesariamente las soluciones oficiales de las cátedras. Úsalos como guía de estudio.
 
----
+## 🚀 Tecnologías Utilizadas
 
-## 📚 Estructura del Repositorio
+* **Lenguajes:** Assembler MSX88 y Assembler MIPS64
+* **Simuladores:** MSX88 y WinMIPS64
+* **Control de Versiones:** Git & GitHub
 
-El contenido se organiza según los temas principales de la materia:
+## 📁 Enunciados de las Prácticas
 
-### 1. Lenguaje Ensamblador (MSX88)
-Programación de bajo nivel para comprender cómo el procesador ejecuta las instrucciones.
+🔹 [Práctica 1: Subrutinas y Pila](https://github.com/oderayferrer/Arquitectura_De_Computadoras/blob/main/Practica%201%20-%20Subrutinas%20y%20Pila%20-%20AC2025.pdf)
+🔹 [Práctica 2: Entrada/Salida](https://github.com/oderayferrer/Arquitectura_De_Computadoras/blob/main/Practica%202%20-%20E_S%20-%20AC2025.pdf)
+🔹 [Práctica 3: Interrupciones por Hardware](https://github.com/oderayferrer/Arquitectura_De_Computadoras/blob/main/Practica%203%20-%20Interrupciones%20por%20Hardware-1.pdf)
+🔹 [Práctica 4: MIPS - Pila, Subrutinas y Convención](https://github.com/oderayferrer/Arquitectura_De_Computadoras/blob/main/Practica%204%20-%20MIPS.%20Pila%2C%20Subrutina%20y%20Convenci%C3%B3n%20-%20AC2025.pdf)
+🔹 [Práctica 5: CPI, Atascos RAW y Forwarding](https://github.com/oderayferrer/Arquitectura_De_Computadoras/blob/main/Practica%205%20-%20CPI.%20Atascos%20RAW.%20Forwarding-AC2025.pdf)
+🔹 [Práctica 6: Cauce y Atascos](https://github.com/oderayferrer/Arquitectura_De_Computadoras/blob/main/Practica%206%20-%20Cauce%20y%20Atascos-AC2025.pdf)
 
-* **Lenguaje:** Assembler MSX88
-* **Conceptos clave:** Registros, modos de direccionamiento, instrucciones aritméticas y lógicas, saltos y estructuras de control, pila y subrutinas, interrupciones, E/S (puertos, PIO, timer, handshake).
+## 💻 Resoluciones
 
-### 2. Arquitectura de Procesadores (WinMIPS64)
-Estudio de la ejecución de instrucciones en un procesador segmentado.
+Los códigos que resolví están en la raíz del repositorio, en archivos `.txt` y `.s` (por ejemplo `practicauno.txt.txt`, `practicatres.txt`, `practica4.txt`, `practica5.txt` y `practica6.txt`), junto con ejercicios de práctica para el examen (`practicaexamen.txt` y `practicaExamenWinMips.txt`).
 
-* **Lenguaje:** Assembler MIPS64
-* **Conceptos clave:** Pipeline, riesgos (de datos, de control y estructurales), forwarding, predicción de saltos, optimización de código y análisis de rendimiento.
+## 📖 Material Teórico
 
-### 3. Representación de la Información
-* **Conceptos clave:** Sistemas de numeración, aritmética binaria, representación de números con signo y en punto flotante, y organización de la memoria.
+En la carpeta [teorico](https://github.com/oderayferrer/Arquitectura_De_Computadoras/tree/main/teorico) dejo las clases de la materia: entrada/salida, interrupciones, memoria y caché, segmentación de cauce, atascos, RISC, procesadores superescalares y procesamiento paralelo.
 
----
+## 📬 Contacto
 
-## 🛠️ Tecnologías y Herramientas
+¿Tenés alguna duda, querés conectar o tenés alguna corrección?
 
-* **MSX88:** Simulador del procesador Intel 8088.
-* **WinMIPS64:** Simulador del procesador MIPS64 con pipeline.
-
----
-
-## 🚀 Cómo ejecutar los proyectos
-
-Cada carpeta puede tener sus propias instrucciones, pero a nivel general:
-
-* **Para MSX88:** Abrir el archivo `.asm` en el simulador, ensamblarlo y ejecutarlo paso a paso o completo.
-* **Para WinMIPS64:** Cargar el archivo `.s` en el simulador, configurar las opciones de pipeline si hace falta y ejecutar el programa observando los ciclos.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/oderay-ferrer)
