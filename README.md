@@ -6,6 +6,9 @@
 > [!IMPORTANT]
 > Las resoluciones compartidas en este repositorio son de carácter personal. No representan necesariamente las soluciones oficiales de las cátedras. Úsalos como guía de estudio.
 
+> [!NOTE]
+> Los ejercicios que no figuran en este repositorio fueron resueltos en papel, por lo que no están subidos en formato digital.
+
 ## 🚀 Tecnologías Utilizadas
 
 * **Lenguajes:** Assembler MSX88 y Assembler MIPS64
